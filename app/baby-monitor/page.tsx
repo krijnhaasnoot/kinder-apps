@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Smartphone, Lock, Moon, Shield, Download } from "lucide-react";
+import { Smartphone, Lock, Moon, Shield, Download, Monitor } from "lucide-react";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -144,9 +144,14 @@ export default function BabyMonitorPage() {
         <div className={styles.ctaInner}>
           <h2 className={styles.ctaTitle}>Ready for calmer nights?</h2>
           <p className={styles.ctaText}>
-            Kinder Baby Monitor is coming to the App Store.
+            Kinder Baby Monitor is coming to the App Store — or try it right now,
+            right in your browser.
           </p>
           <div className={styles.ctaButtons}>
+            <Link href="/baby-monitor/live" className={styles.ctaPrimary}>
+              <Monitor aria-hidden="true" />
+              Open the web monitor
+            </Link>
             <span className={styles.ctaBadge}>
               <Download aria-hidden="true" />
               iOS — Coming soon
