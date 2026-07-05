@@ -155,6 +155,10 @@
   color: var(--color-kinder);
 }
 
+.linkBabyMonitor {
+  color: var(--color-babymonitor);
+}
+
 .linkBirthflow {
   color: var(--color-birthflow);
 }

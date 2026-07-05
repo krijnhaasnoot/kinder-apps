@@ -7,6 +7,7 @@ import styles from "./Nav.module.css";
 const links = [
   { href: "/", label: "Home" },
   { href: "/kinder", label: "Kinder" },
+  { href: "/baby-monitor", label: "Baby Monitor" },
   { href: "/moment", label: "Moment" },
   { href: "/birthflow", label: "Birthflow" },
   { href: "/petnames", label: "Petnames" },

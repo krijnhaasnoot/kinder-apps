@@ -7,9 +7,11 @@ Landing pages and privacy policies for the Kinder app family: **Kinder**, **Mome
 | App | Description |
 |---|---|
 | **Kinder** | Baby name swiping for couples |
+| **Baby Monitor** | Private, end-to-end encrypted baby monitor from two iPhones |
 | **Moment** | Calm fertility & cycle tracking |
 | **Birthflow** | Contraction timer for labor |
 | **Petnames** | Pet name swiping |
+| **Iglo** | Ski group tracker |
 
 ## Tech Stack
 
@@ -42,6 +44,9 @@ app/
   kinder/
     page.tsx            # Kinder app page
     privacy/page.tsx    # Kinder privacy policy
+  baby-monitor/
+    page.tsx            # Baby Monitor app page
+    privacy/page.tsx    # Baby Monitor privacy policy
   moment/
     page.tsx            # Moment app page
     privacy/page.tsx    # Moment privacy policy

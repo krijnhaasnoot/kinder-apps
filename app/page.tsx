@@ -11,7 +11,7 @@ export default function Home() {
         <div className={styles.heroInner}>
           <h1 className={styles.heroTitle}>The Kinder Family</h1>
           <p className={styles.heroText}>
-            Five apps designed with care for life&apos;s most important moments
+            Six apps designed with care for life&apos;s most important moments
             — from choosing names to welcoming new life.
           </p>
         </div>
@@ -40,6 +40,31 @@ export default function Home() {
               partner, and find the perfect name for your little one.
             </p>
             <span className={`${styles.cardLink} ${styles.linkKinder}`}>
+              Learn more <ArrowRight />
+            </span>
+          </Link>
+
+          {/* Baby Monitor */}
+          <Link href="/baby-monitor" className={styles.card}>
+            <div className={styles.cardHeader}>
+              <Image
+                src="/images/baby-monitor-icon.png"
+                alt="Kinder Baby Monitor"
+                width={56}
+                height={56}
+                className={styles.appIcon}
+              />
+              <div className={styles.cardInfo}>
+                <h2 className={styles.cardTitle}>Baby Monitor</h2>
+                <p className={styles.cardSubtitle}>Private video baby monitor</p>
+              </div>
+            </div>
+            <p className={styles.cardText}>
+              Turn two iPhones into a private baby monitor. Watch and listen from
+              the next room or across town over an end-to-end encrypted
+              connection — no extra hardware.
+            </p>
+            <span className={`${styles.cardLink} ${styles.linkBabyMonitor}`}>
               Learn more <ArrowRight />
             </span>
           </Link>
@@ -186,6 +211,16 @@ export default function Home() {
                 className={styles.familyAppIcon}
               />
               <span className={styles.familyLabel}>Kinder</span>
+            </div>
+            <div className={styles.familyItem}>
+              <Image
+                src="/images/baby-monitor-icon.png"
+                alt="Baby Monitor"
+                width={96}
+                height={96}
+                className={styles.familyAppIcon}
+              />
+              <span className={styles.familyLabel}>Baby Monitor</span>
             </div>
             <div className={styles.familyItem}>
               <div
