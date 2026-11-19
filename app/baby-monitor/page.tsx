@@ -144,18 +144,23 @@ export default function BabyMonitorPage() {
         <div className={styles.ctaInner}>
           <h2 className={styles.ctaTitle}>Ready for calmer nights?</h2>
           <p className={styles.ctaText}>
-            Kinder Baby Monitor is coming to the App Store — or try it right now,
-            right in your browser.
+            Kinder Baby Monitor is in beta — join on TestFlight, or try it right
+            now, right in your browser.
           </p>
           <div className={styles.ctaButtons}>
-            <Link href="/baby-monitor/live" className={styles.ctaPrimary}>
+            <a
+              href="https://testflight.apple.com/join/MhNj4xaJ"
+              className={styles.ctaPrimary}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Download aria-hidden="true" />
+              Join the iOS beta on TestFlight
+            </a>
+            <Link href="/baby-monitor/live" className={styles.ctaSecondary}>
               <Monitor aria-hidden="true" />
               Open the web monitor
             </Link>
-            <span className={styles.ctaBadge}>
-              <Download aria-hidden="true" />
-              iOS — Coming soon
-            </span>
           </div>
         </div>
       </section>
