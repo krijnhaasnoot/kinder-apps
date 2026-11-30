@@ -221,9 +221,6 @@ export default function MountainPackPage() {
               Android: join on Google Play
             </a>
           </div>
-          <p className={styles.ctaNote}>
-            The Android link works as soon as Google has approved the app.
-          </p>
           <a
             href={`${SITE}/en`}
             className={styles.ctaSiteLink}
