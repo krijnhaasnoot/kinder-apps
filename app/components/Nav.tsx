@@ -11,7 +11,7 @@ const links = [
   { href: "/moment", label: "Moment" },
   { href: "/birthflow", label: "Birthflow" },
   { href: "/petnames", label: "Petnames" },
-  { href: "/iglo", label: "Iglo" },
+  { href: "/mountain-pack", label: "Mountain Pack" },
 ];
 
 export default function Nav() {

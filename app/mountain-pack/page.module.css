@@ -77,7 +77,7 @@
 .featureIcon svg {
   width: 24px;
   height: 24px;
-  color: var(--color-iglo);
+  color: var(--color-pack);
 }
 
 .featureTitle {
@@ -124,7 +124,7 @@
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background-color: var(--color-iglo);
+  background-color: var(--color-pack);
   color: white;
   display: inline-flex;
   align-items: center;
@@ -189,7 +189,7 @@
 .privacyItem svg {
   width: 20px;
   height: 20px;
-  color: var(--color-iglo);
+  color: var(--color-pack);
   flex-shrink: 0;
   margin-top: 0.15rem;
 }
@@ -231,6 +231,83 @@
   gap: 1rem;
   justify-content: center;
   align-items: center;
+}
+
+.ctaPrimary,
+.ctaSecondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  font-family: inherit;
+  min-height: 48px;
+  text-decoration: none;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.ctaPrimary {
+  background-color: var(--color-pack);
+  color: white;
+  border: none;
+}
+
+.ctaPrimary:hover {
+  color: white;
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.ctaSecondary {
+  background-color: var(--color-bg-muted);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+
+.ctaSecondary:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.ctaPrimary svg,
+.ctaSecondary svg {
+  width: 20px;
+  height: 20px;
+}
+
+.ctaNote {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.ctaSiteLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  margin-top: 1.5rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-pack);
+}
+
+.ctaSiteLink svg {
+  width: 16px;
+  height: 16px;
+}
+
+.privacyMore {
+  margin-top: 1.25rem;
+  font-size: 0.9375rem;
+  color: var(--color-text-secondary);
+}
+
+.privacyMore a {
+  color: var(--color-pack);
+  text-decoration: underline;
 }
 
 .ctaBadge {

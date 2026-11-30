@@ -11,7 +11,7 @@ Landing pages and privacy policies for the Kinder app family: **Kinder**, **Mome
 | **Moment** | Calm fertility & cycle tracking |
 | **Birthflow** | Contraction timer for labor |
 | **Petnames** | Pet name swiping |
-| **Iglo** | Ski group tracker |
+| **Mountain Pack** | Ski app for you and your group (landing page links to [mountainpack.vercel.app](https://mountainpack.vercel.app)) |
 
 ## Tech Stack
 

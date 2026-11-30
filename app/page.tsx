@@ -131,26 +131,26 @@ export default function Home() {
             </span>
           </Link>
 
-          {/* Iglo */}
-          <Link href="/iglo" className={styles.card}>
+          {/* Mountain Pack */}
+          <Link href="/mountain-pack" className={styles.card}>
             <div className={styles.cardHeader}>
               <Image
-                src="/images/iglo-icon.png"
-                alt="Iglo"
+                src="/images/mountain-pack-icon.png"
+                alt="Mountain Pack"
                 width={56}
                 height={56}
                 className={styles.appIcon}
               />
               <div className={styles.cardInfo}>
-                <h2 className={styles.cardTitle}>Iglo</h2>
-                <p className={styles.cardSubtitle}>Ski group tracker</p>
+                <h2 className={styles.cardTitle}>Mountain Pack</h2>
+                <p className={styles.cardSubtitle}>Ski app for you and your group</p>
               </div>
             </div>
             <p className={styles.cardText}>
-              Keep your ski group together on the slopes. Share locations, set
-              meeting points, and track your runs.
+              Track your ski day, see your friends on the map and meet up at the
+              lift or the hut. Kids under 13 ski along with their family.
             </p>
-            <span className={`${styles.cardLink} ${styles.linkIglo}`}>
+            <span className={`${styles.cardLink} ${styles.linkPack}`}>
               Learn more <ArrowRight />
             </span>
           </Link>
@@ -248,13 +248,13 @@ export default function Home() {
             </div>
             <div className={styles.familyItem}>
               <Image
-                src="/images/iglo-icon.png"
-                alt="Iglo"
+                src="/images/mountain-pack-icon.png"
+                alt="Mountain Pack"
                 width={96}
                 height={96}
                 className={styles.familyAppIcon}
               />
-              <span className={styles.familyLabel}>Iglo</span>
+              <span className={styles.familyLabel}>Mountain Pack</span>
             </div>
           </div>
         </div>
