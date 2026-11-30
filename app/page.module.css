@@ -128,8 +128,8 @@
   background-color: var(--color-petnames);
 }
 
-.iconIglo {
-  background-color: var(--color-iglo);
+.iconPack {
+  background-color: var(--color-pack);
 }
 
 /* Card Link */
@@ -171,8 +171,8 @@
   color: var(--color-petnames);
 }
 
-.linkIglo {
-  color: var(--color-iglo);
+.linkPack {
+  color: var(--color-pack);
 }
 
 /* Philosophy Section */
@@ -311,8 +311,8 @@
   background-color: var(--color-petnames);
 }
 
-.familyIconIglo {
-  background-color: var(--color-iglo);
+.familyIconPack {
+  background-color: var(--color-pack);
 }
 
 .familyLabel {
