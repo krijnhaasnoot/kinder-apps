@@ -132,7 +132,7 @@ export default function Home() {
           </Link>
 
           {/* Mountain Pack */}
-          <Link href="/mountain-pack" className={styles.card}>
+          <Link href="https://mountainpack.vercel.app/" className={styles.card}>
             <div className={styles.cardHeader}>
               <Image
                 src="/images/mountain-pack-icon.png"
