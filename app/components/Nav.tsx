@@ -11,7 +11,7 @@ const links = [
   { href: "/moment", label: "Moment" },
   { href: "/birthflow", label: "Birthflow" },
   { href: "/petnames", label: "Petnames" },
-  { href: "/mountain-pack", label: "Mountain Pack" },
+  { href: "https://mountainpack.vercel.app/", label: "Mountain Pack" },
 ];
 
 export default function Nav() {
