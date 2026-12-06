@@ -116,8 +116,8 @@ export default function KinderPage() {
               <li className={styles.privacyItem}>
                 <Heart fill="currentColor" aria-hidden="true" />
                 <p>
-                  <strong>Private by default:</strong> Your name preferences are
-                  only shared with your partner.
+                  <strong>Private by default:</strong> Your partner only sees
+                  the names you both like.
                 </p>
               </li>
               <li className={styles.privacyItem}>
