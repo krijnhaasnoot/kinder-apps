@@ -45,10 +45,21 @@ export default function PrivacyPage() {
       <section className={styles.section}>
         <h2 className={styles.sectionTitle}>Analytics</h2>
         <p className={styles.pageText}>
-          We collect anonymous usage analytics to understand how our apps are
-          used and to improve the experience. This data does not include any
-          personal information, health data, or content you create within the
-          apps.
+          We use analytics and crash-reporting tools to see how our apps are
+          used and to fix problems. Depending on the app, these are Google
+          Analytics for Firebase, Mixpanel or PostHog for usage statistics, and
+          Bugsnag or Firebase Crashlytics for crash reports.
+        </p>
+        <p className={styles.pageText}>
+          These tools record what you do in the app, such as which screens you
+          open and which names you like, skip or add. They also receive
+          information about your device and a random ID for your installation.
+          They don&apos;t receive your email address or account details, so the
+          data is linked to that random ID, not to you by name.
+        </p>
+        <p className={styles.pageText}>
+          They never receive your cycle data from Moment or your contraction
+          timings from Birthflow.
         </p>
       </section>
 
@@ -81,12 +92,81 @@ export default function PrivacyPage() {
       </section>
 
       <section className={styles.section}>
-        <h2 className={styles.sectionTitle}>Advertising &amp; paid features</h2>
+        <h2 className={styles.sectionTitle}>Advertising</h2>
         <p className={styles.pageText}>
-          Some apps may include optional paid features or non-intrusive
-          advertising in the future. We will always be transparent about any
-          changes and will never use your personal or health data for ad
-          targeting.
+          Kinder shows banner ads. Our other apps (Moment, Birthflow and
+          Petnames) show no ads.
+        </p>
+        <p className={styles.pageText}>
+          The ads come from Google AdMob. To show ads, measure them and prevent
+          fraud, Google collects information from your device:
+        </p>
+        <ul className={styles.list}>
+          <li>your IP address, and the approximate location it reveals</li>
+          <li>information about your device and the app</li>
+          <li>how you interact with the ads</li>
+          <li>on Android, your device&apos;s advertising ID</li>
+        </ul>
+        <p className={styles.pageText}>
+          Kinder doesn&apos;t add anything from the app to its ad requests, such
+          as your name choices, matches or partner link.
+        </p>
+        <p className={styles.pageText}>
+          <strong>
+            In the European Economic Area, the United Kingdom and Switzerland:
+          </strong>
+        </p>
+        <ul className={styles.list}>
+          <li>
+            Kinder asks for your consent with Google&apos;s consent form before
+            any ads load.
+          </li>
+          <li>
+            The form has a &ldquo;Do not consent&rdquo; button, and Kinder works
+            the same whichever you choose.
+          </li>
+          <li>
+            If you say no, you may still see ads, but they won&apos;t be
+            personalised.
+          </li>
+          <li>
+            You can change your choice at any time in Settings › Privacy
+            settings.
+          </li>
+        </ul>
+        <p className={styles.pageText}>
+          <strong>Elsewhere,</strong> Google may use this information to
+          personalise ads.
+        </p>
+        <ul className={styles.list}>
+          <li>
+            On iPhone, Kinder doesn&apos;t ask for permission to track you, so
+            Google can&apos;t use your device&apos;s advertising identifier.
+          </li>
+          <li>
+            On Android, you can reset or delete your advertising ID in your
+            phone&apos;s settings.
+          </li>
+        </ul>
+        <p className={styles.pageText}>
+          You can read how Google uses this information in{" "}
+          <a
+            href="https://policies.google.com/technologies/partner-sites"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            How Google uses information from sites or apps that use our services
+          </a>
+          .
+        </p>
+      </section>
+
+      <section className={styles.section}>
+        <h2 className={styles.sectionTitle}>Paid features</h2>
+        <p className={styles.pageText}>
+          Some apps offer optional purchases, such as extra name sets in Kinder.
+          The Apple App Store and Google Play handle the payment, so we never
+          receive your payment details.
         </p>
       </section>
 
@@ -109,7 +189,7 @@ export default function PrivacyPage() {
       <hr className={styles.divider} />
 
       <p className={styles.pageText} style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)" }}>
-        This policy is effective as of February 2026 and applies to all Kinder
+        This policy was last updated in December 2026 and applies to all Kinder
         apps available on the Apple App Store and Google Play Store. We may
         update this policy from time to time — any changes will be reflected on
         this page.
