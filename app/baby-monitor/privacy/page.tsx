@@ -5,7 +5,7 @@ import styles from "../../shared.module.css";
 export const metadata: Metadata = {
   title: "Kinder Baby Monitor — Privacy Policy",
   description:
-    "Privacy policy for Kinder Baby Monitor, the private, end-to-end encrypted baby monitor for iPhone.",
+    "Privacy policy for Kinder Baby Monitor, the private, end-to-end encrypted baby monitor for iPhone and Android.",
 };
 
 export default function BabyMonitorPrivacyPage() {
@@ -15,9 +15,10 @@ export default function BabyMonitorPrivacyPage() {
 
       <p className={styles.pageText}>
         Kinder Baby Monitor is built to be private by default. It turns two
-        iPhones you already own into a baby monitor, and it is designed so that
-        the video and audio of your baby stay between your own devices. This
-        policy explains exactly what the app does and does not collect.
+        phones you already own (iPhone or Android) into a baby monitor, and it is
+        designed so that the video and audio of your baby stay between your own
+        devices. This policy explains exactly what the app does and does not
+        collect.
       </p>
 
       <hr className={styles.divider} />
@@ -62,11 +63,12 @@ export default function BabyMonitorPrivacyPage() {
         <h2 className={styles.sectionTitle}>Optional AI sleep summary</h2>
         <p className={styles.pageText}>
           If you turn on the optional nightly recap, the app sends only anonymous
-          sleep numbers — such as total sleep time and the number of times your
-          baby stirred — to our processor to generate a short, plain-words
-          summary. No audio, no video, and no names are ever sent. You can turn
-          this feature off at any time in Settings, in which case the recap is
-          generated entirely on your device.
+          sleep numbers — such as total sleep time, wake times and the number of
+          times your baby stirred — through our server (Supabase) to our
+          processor Anthropic, whose AI writes a short, plain-words summary. No
+          audio, no video, and no names are ever sent. You can turn this feature
+          off at any time in Settings, in which case the recap is generated
+          entirely on your device.
         </p>
       </section>
 
@@ -75,9 +77,18 @@ export default function BabyMonitorPrivacyPage() {
         <p className={styles.pageText}>
           We collect a small amount of anonymous, non-identifying usage analytics
           (for example, that a monitoring session started) to understand how the
-          app is used and to improve reliability. This data cannot be used to
-          identify you or your baby, and we do not track you across other apps or
-          websites.
+          app is used and to improve reliability. These events are linked only to a
+          random ID that the app creates on your phone, not to your name or
+          account, and are processed for us by PostHog on servers in the EU. We do
+          not track you across other apps or websites. You can turn analytics off
+          at any time in Settings.
+        </p>
+        <p className={styles.pageText}>
+          On Android, the app also uses Google ML Kit and the Google code scanner
+          to recognise a face and to scan the pairing code. The camera images are
+          processed on your phone. These Google components do send Google technical
+          data, such as the phone model, app version, performance figures and an
+          installation ID, for diagnostics and usage analytics.
         </p>
       </section>
 
@@ -87,9 +98,9 @@ export default function BabyMonitorPrivacyPage() {
           Your activity history and preferences are stored on your device. Your
           data is <strong>never sold</strong>, and nothing about your baby is
           shared with advertisers or other third parties. The limited service
-          providers we use (for the connection and the optional AI summary) only
-          ever process the encrypted stream or the anonymous numbers described
-          above.
+          providers we use (for the connection, the optional AI summary and the
+          analytics) only process the encrypted stream or the limited data
+          described above.
         </p>
       </section>
 
@@ -134,9 +145,10 @@ export default function BabyMonitorPrivacyPage() {
         className={styles.pageText}
         style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)" }}
       >
-        This policy is effective as of July 2026 and applies to Kinder Baby
-        Monitor on the Apple App Store. We may update this policy from time to
-        time — any changes will be reflected on this page.
+        This policy is effective as of 31 December 2026 and applies to Kinder
+        Baby Monitor on the Apple App Store and on Google Play. We may update
+        this policy from time to time — any changes will be reflected on this
+        page.
       </p>
 
       <Link href="/baby-monitor" className={styles.backLink}>
