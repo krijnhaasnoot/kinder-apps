@@ -31,8 +31,10 @@ export default function BirthflowPrivacyPage() {
         <ul className={styles.list}>
           <li>
             <strong>Contraction data:</strong> When you track contractions,
-            timestamps and durations are stored to show you intervals and
-            patterns. This data is stored locally on your device where possible.
+            timestamps and durations are stored on your own phone to show you
+            intervals and patterns. They are never sent to us. The same goes for
+            notes such as when your waters broke, and your midwife&apos;s phone
+            number.
           </li>
           <li>
             <strong>No account required:</strong> Birthflow does not require you
@@ -43,49 +45,45 @@ export default function BirthflowPrivacyPage() {
       </section>
 
       <section className={styles.section}>
-        <h2 className={styles.sectionTitle}>Local-first design</h2>
+        <h2 className={styles.sectionTitle}>Everything stays on your phone</h2>
         <p className={styles.pageText}>
-          Birthflow is designed with a local-first approach. Your contraction
-          data is stored on your device where possible, minimising the amount of
-          data that leaves your phone. This means your most sensitive data stays
-          with you.
+          Birthflow has no server and no account. Nothing you enter leaves your
+          phone unless you choose to share your overview, make a call or open a
+          link. Your phone may include the app&apos;s data in your own backup.
         </p>
       </section>
 
       <section className={styles.section}>
         <h2 className={styles.sectionTitle}>Analytics</h2>
         <p className={styles.pageText}>
-          We may collect limited, non-sensitive usage analytics to understand how
-          the app is used and to improve the experience. No contraction data,
-          health information, or personal details are included in analytics.
+          Birthflow 2.0 and later contains no analytics or tracking. Older
+          versions (1.x) could send limited usage statistics. These did
+          not include your contraction times or your midwife&apos;s number.
         </p>
       </section>
 
       <section className={styles.section}>
         <h2 className={styles.sectionTitle}>Data storage &amp; security</h2>
         <p className={styles.pageText}>
-          Any data that is stored remotely is protected using industry-standard
-          encryption. We never sell your data to third parties. Health-related
-          data is never used for advertising purposes.
+          Your data is stored on your own phone, and we can&apos;t see it. So we
+          can&apos;t sell or share it either.
         </p>
       </section>
 
       <section className={styles.section}>
         <h2 className={styles.sectionTitle}>Data deletion</h2>
         <p className={styles.pageText}>
-          You can clear your contraction history at any time from within the app.
-          Since data is primarily stored locally, deleting the app also removes
-          your data. If any data is stored remotely, it will be permanently
-          deleted upon request.
+          You can delete individual contractions or your whole history in the app.
+          Deleting the app also removes its data from your phone.
         </p>
       </section>
 
       <section className={styles.section}>
-        <h2 className={styles.sectionTitle}>Advertising &amp; paid features</h2>
+        <h2 className={styles.sectionTitle}>Free, without ads</h2>
         <p className={styles.pageText}>
-          Birthflow may include optional paid features in the future. We will
-          always be transparent about changes and will never use your personal or
-          health data for ad targeting.
+          Birthflow is free, has no ads and nothing to buy. If you choose to
+          donate, the app opens the website of War Child, and your donation goes
+          directly to them under their own privacy policy.
         </p>
       </section>
 
@@ -111,7 +109,7 @@ export default function BirthflowPrivacyPage() {
         className={styles.pageText}
         style={{ fontSize: "0.8125rem", color: "var(--color-text-muted)" }}
       >
-        This policy is effective as of February 2026 and applies to Birthflow on
+        This policy is effective as of January 2027 and applies to Birthflow on
         the Apple App Store and Google Play Store. We may update this policy from
         time to time — any changes will be reflected on this page.
       </p>
