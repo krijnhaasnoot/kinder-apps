@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import styles from "../shared.module.css";
 
 export const metadata: Metadata = {
@@ -18,6 +19,14 @@ export default function PrivacyPage() {
         and we treat it with care.
       </p>
 
+      <div className={styles.note}>
+        <strong>Birthflow works differently.</strong> From version 2.0 it has no
+        account, no server and no analytics: what you enter stays on your own
+        phone. The parts below about accounts, partner linking, analytics and our
+        servers don&apos;t apply to it. See the{" "}
+        <Link href="/birthflow/privacy">Birthflow privacy policy</Link>.
+      </div>
+
       <hr className={styles.divider} />
 
       <section className={styles.section}>
@@ -31,8 +40,8 @@ export default function PrivacyPage() {
           <li>
             <strong>App-specific data:</strong> Depending on the app, this may
             include baby name preferences (Kinder), cycle and fertility data
-            (Moment), contraction timings (Birthflow), or pet name favourites
-            (Petnames).
+            (Moment), or pet name favourites (Petnames). Contraction timings in
+            Birthflow stay on your own phone and are never sent to us.
           </li>
           <li>
             <strong>Partner linking:</strong> Some apps allow you to link with a

@@ -87,8 +87,8 @@ export default function BirthflowPage() {
               <li className={styles.privacyItem}>
                 <Shield aria-hidden="true" />
                 <p>
-                  <strong>Local-first:</strong> Your contraction data is stored
-                  locally on your device where possible.
+                  <strong>Stays on your phone:</strong> Your contraction data is
+                  stored on your own phone and never sent to us.
                 </p>
               </li>
               <li className={styles.privacyItem}>
@@ -117,8 +117,9 @@ export default function BirthflowPage() {
           </div>
           <h2 className={styles.warChildTitle}>Supporting War Child</h2>
           <p className={styles.warChildText}>
-            Birthflow is made from gratitude for a safe start. All proceeds are
-            donated to War Child, supporting children growing up in conflict.
+            Birthflow is made from gratitude for a safe start. The app is free.
+            If you&apos;d like to give something back, you can donate directly to
+            War Child, which supports children growing up in conflict.
           </p>
           <a
             href="https://actie.voorwarchild.nl/fundraisers/birthflow"
